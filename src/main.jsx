@@ -9,7 +9,6 @@ import { AuthProvider } from './context/AuthContext.jsx'
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <BrowserRouter>
-      {/* 2. Asegúrate de que SÍ está envolviendo al resto */}
       <AuthProvider>
         <CartProvider>
           <App />

@@ -4,7 +4,6 @@ export const Cart = () => {
   
   const { cart, clearCart } = useCart();
 
-  // 3. Renderizado condicional
   if (cart.length === 0) {
     return (
       <div style={{ padding: '20px', textAlign: 'center' }}>
@@ -14,7 +13,6 @@ export const Cart = () => {
     );
   }
 
-  // 4. Si hay productos, los muestra (Req 1: Mostrar el carrito)
   return (
     <div style={{ padding: '20px' }}>
       <h2>Tu Carrito</h2>

@@ -3,8 +3,7 @@ export const ItemDetail = ({ product }) => {
   const { addItem } = useCart();
 
   const handleAddToCart = () => {
-    // (Req 1: evento de clic)
-    // Agregamos 1 unidad. (En el futuro, puedes agregar un contador de cantidad)
+
     addItem(product, 1); 
     alert(`Agregaste 1 ${product.title} al carrito!`);
   };

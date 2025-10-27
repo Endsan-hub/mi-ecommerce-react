@@ -16,15 +16,12 @@ export const NavBar = () => {
       <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
         <CartWidget />
         
-        {/* 3. LÓGICA DE LOGIN/LOGOUT */}
         {user ? (
-          // Si hay usuario, muestra su nombre y botón de Logout
           <>
             <span>Hola, {user.username}</span>
             <button onClick={logout}>Logout</button>
           </>
         ) : (
-          // Si no hay usuario, muestra el Link a Login
           <Link to="/login">Login</Link>
         )}
       </div>

@@ -15,10 +15,8 @@ function App() {
         <Route path="/categoria/:idCategoria" element={<ItemListContainer />} />
         <Route path="/producto/:idProducto" element={<ItemDetailContainer />} />
         
-        {/* 2. AGREGA LA RUTA DE LOGIN */}
         <Route path="/login" element={<Login />} />
 
-        {/* 3. MODIFICA LA RUTA DEL CARRITO */}
         <Route 
           path="/cart" 
           element={
